@@ -1,0 +1,4082 @@
+[
+  {
+    "id": "TABU-001",
+    "source_page": 2,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "CAMA",
+    "forbidden_words": [
+      "HABITACIÓN",
+      "CASA",
+      "DORMIR"
+    ]
+  },
+  {
+    "id": "TABU-002",
+    "source_page": 2,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "LLUVIA",
+    "forbidden_words": [
+      "AGUA",
+      "CIELO",
+      "NUBE"
+    ]
+  },
+  {
+    "id": "TABU-003",
+    "source_page": 2,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "MUELA",
+    "forbidden_words": [
+      "DIENTE",
+      "BOCA",
+      "MORDER"
+    ]
+  },
+  {
+    "id": "TABU-004",
+    "source_page": 2,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "SALÓN",
+    "forbidden_words": [
+      "TELEVISIÓN",
+      "SOFÁ",
+      "CASA"
+    ]
+  },
+  {
+    "id": "TABU-005",
+    "source_page": 2,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "PAN",
+    "forbidden_words": [
+      "ALIMENTO",
+      "BARRA",
+      "BOCADILLO"
+    ]
+  },
+  {
+    "id": "TABU-006",
+    "source_page": 2,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "ZAPATO",
+    "forbidden_words": [
+      "PIE",
+      "CAMINAR",
+      "CALCETÍN"
+    ]
+  },
+  {
+    "id": "TABU-007",
+    "source_page": 2,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "MALETA",
+    "forbidden_words": [
+      "VIAJE",
+      "ROPA",
+      "LLEVAR"
+    ]
+  },
+  {
+    "id": "TABU-008",
+    "source_page": 2,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "COMER",
+    "forbidden_words": [
+      "BOCA",
+      "ALIMENTO",
+      "BEBER"
+    ]
+  },
+  {
+    "id": "TABU-009",
+    "source_page": 2,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "CALLE",
+    "forbidden_words": [
+      "CIUDAD",
+      "SEMÁFORO",
+      "ACERA"
+    ]
+  },
+  {
+    "id": "TABU-010",
+    "source_page": 2,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "CINE",
+    "forbidden_words": [
+      "PANTALLA",
+      "PELÍCULA",
+      "ACTOR"
+    ]
+  },
+  {
+    "id": "TABU-011",
+    "source_page": 2,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "ALFOMBRA",
+    "forbidden_words": [
+      "SUELO",
+      "CASA",
+      "PISAR"
+    ]
+  },
+  {
+    "id": "TABU-012",
+    "source_page": 2,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "TELÉFONO",
+    "forbidden_words": [
+      "NÚMERO",
+      "LLAMAR",
+      "MÓVIL"
+    ]
+  },
+  {
+    "id": "TABU-013",
+    "source_page": 2,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "TAXI",
+    "forbidden_words": [
+      "COCHE",
+      "CIUDAD",
+      "CONDUCIR"
+    ]
+  },
+  {
+    "id": "TABU-014",
+    "source_page": 2,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "FÚTBOL",
+    "forbidden_words": [
+      "BALÓN",
+      "DEPORTE",
+      "JUGAR"
+    ]
+  },
+  {
+    "id": "TABU-015",
+    "source_page": 2,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "BICICLETA",
+    "forbidden_words": [
+      "MONTAR",
+      "RUEDA",
+      "CICLISTA"
+    ]
+  },
+  {
+    "id": "TABU-016",
+    "source_page": 2,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "QUIOSCO",
+    "forbidden_words": [
+      "COMPRAR",
+      "PERIÓDICO",
+      "REVISTA"
+    ]
+  },
+  {
+    "id": "TABU-017",
+    "source_page": 2,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "PANTALÓN",
+    "forbidden_words": [
+      "VESTIR",
+      "CAMISA",
+      "FALDA"
+    ]
+  },
+  {
+    "id": "TABU-018",
+    "source_page": 2,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "MÉDICO",
+    "forbidden_words": [
+      "ENFERMO",
+      "CURAR",
+      "HOSPITAL"
+    ]
+  },
+  {
+    "id": "TABU-019",
+    "source_page": 2,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "TIENDA",
+    "forbidden_words": [
+      "COMPRAR",
+      "DINERO",
+      "MERCADO"
+    ]
+  },
+  {
+    "id": "TABU-020",
+    "source_page": 2,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "COMPRAR",
+    "forbidden_words": [
+      "TIENDA",
+      "VENDER",
+      "DINERO"
+    ]
+  },
+  {
+    "id": "TABU-021",
+    "source_page": 2,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "COLEGIO",
+    "forbidden_words": [
+      "ESTUDIANTE",
+      "PROFESOR",
+      "EXAMEN"
+    ]
+  },
+  {
+    "id": "TABU-022",
+    "source_page": 2,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "PRIMO",
+    "forbidden_words": [
+      "HIJO",
+      "HERMANO",
+      "FAMILIA"
+    ]
+  },
+  {
+    "id": "TABU-023",
+    "source_page": 2,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "ESCRIBIR",
+    "forbidden_words": [
+      "CARTA",
+      "BOLÍGRAFO",
+      "PAPEL"
+    ]
+  },
+  {
+    "id": "TABU-024",
+    "source_page": 2,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "VACACIONES",
+    "forbidden_words": [
+      "TRABAJO",
+      "VERANO",
+      "PLAYA"
+    ]
+  },
+  {
+    "id": "TABU-025",
+    "source_page": 2,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "GATO",
+    "forbidden_words": [
+      "ANIMAL",
+      "PERRO",
+      "MASCOTA"
+    ]
+  },
+  {
+    "id": "TABU-026",
+    "source_page": 2,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "FIESTA",
+    "forbidden_words": [
+      "CUMPLEAÑOS",
+      "BAILE",
+      "DIVERTIRSE"
+    ]
+  },
+  {
+    "id": "TABU-027",
+    "source_page": 2,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "CASARSE",
+    "forbidden_words": [
+      "NOVIOS",
+      "BODA",
+      "MARIDO"
+    ]
+  },
+  {
+    "id": "TABU-028",
+    "source_page": 2,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "SILLÓN",
+    "forbidden_words": [
+      "SALÓN",
+      "SOFÁ",
+      "SENTARSE"
+    ]
+  },
+  {
+    "id": "TABU-029",
+    "source_page": 2,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "AFEITARSE",
+    "forbidden_words": [
+      "BARBA",
+      "HOMBRE",
+      "CUCHILLA"
+    ]
+  },
+  {
+    "id": "TABU-030",
+    "source_page": 2,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "DEDO",
+    "forbidden_words": [
+      "MANO",
+      "SEÑALAR",
+      "UÑA"
+    ]
+  },
+  {
+    "id": "TABU-031",
+    "source_page": 3,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "SUEGRO",
+    "forbidden_words": [
+      "PADRE",
+      "CASARSE",
+      "FAMILIA"
+    ]
+  },
+  {
+    "id": "TABU-032",
+    "source_page": 3,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "INGREDIENTE",
+    "forbidden_words": [
+      "PLATO",
+      "RECETA",
+      "COCINAR"
+    ]
+  },
+  {
+    "id": "TABU-033",
+    "source_page": 3,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "CONTAMINAR",
+    "forbidden_words": [
+      "FÁBRICA",
+      "HUMO",
+      "TRÁFICO"
+    ]
+  },
+  {
+    "id": "TABU-034",
+    "source_page": 3,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "JUBILACIÓN",
+    "forbidden_words": [
+      "TRABAJO",
+      "RETIRARSE",
+      "PENSIÓN"
+    ]
+  },
+  {
+    "id": "TABU-035",
+    "source_page": 3,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "DULCE",
+    "forbidden_words": [
+      "PASTEL",
+      "CARAMELO",
+      "SALADO"
+    ]
+  },
+  {
+    "id": "TABU-036",
+    "source_page": 3,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "ESQUELETO",
+    "forbidden_words": [
+      "HUESO",
+      "CUERPO",
+      "MUERTE"
+    ]
+  },
+  {
+    "id": "TABU-037",
+    "source_page": 3,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "CIEGO",
+    "forbidden_words": [
+      "VER",
+      "OJOS",
+      "GAFAS"
+    ]
+  },
+  {
+    "id": "TABU-038",
+    "source_page": 3,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "BOSTEZAR",
+    "forbidden_words": [
+      "SUEÑO",
+      "BOCA",
+      "ABURRIMIENTO"
+    ]
+  },
+  {
+    "id": "TABU-039",
+    "source_page": 3,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "ASTRONAUTA",
+    "forbidden_words": [
+      "ESPACIO",
+      "NAVE",
+      "PLANETA"
+    ]
+  },
+  {
+    "id": "TABU-040",
+    "source_page": 3,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "ALBORNOZ",
+    "forbidden_words": [
+      "SECAR",
+      "DUCHA",
+      "TOALLA"
+    ]
+  },
+  {
+    "id": "TABU-041",
+    "source_page": 3,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "CONTAGIAR",
+    "forbidden_words": [
+      "ENFERMO",
+      "HOSPITAL",
+      "GRIPE"
+    ]
+  },
+  {
+    "id": "TABU-042",
+    "source_page": 3,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "TERMÓMETRO",
+    "forbidden_words": [
+      "FIEBRE",
+      "MEDIR",
+      "TEMPERATURA"
+    ]
+  },
+  {
+    "id": "TABU-043",
+    "source_page": 3,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "LADRILLO",
+    "forbidden_words": [
+      "CONSTRUIR",
+      "CEMENTO",
+      "CASA"
+    ]
+  },
+  {
+    "id": "TABU-044",
+    "source_page": 3,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "YEMA",
+    "forbidden_words": [
+      "HUEVO",
+      "CLARA",
+      "POSTRE"
+    ]
+  },
+  {
+    "id": "TABU-045",
+    "source_page": 3,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "AMBICIOSO",
+    "forbidden_words": [
+      "DINERO",
+      "PODER",
+      "QUERER"
+    ]
+  },
+  {
+    "id": "TABU-046",
+    "source_page": 3,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "CARPETA",
+    "forbidden_words": [
+      "ORDENADOR",
+      "OFICINA",
+      "DOCUMENTOS"
+    ]
+  },
+  {
+    "id": "TABU-047",
+    "source_page": 3,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "SUBRAYAR",
+    "forbidden_words": [
+      "LIBRO",
+      "LÁPIZ",
+      "APUNTES"
+    ]
+  },
+  {
+    "id": "TABU-048",
+    "source_page": 3,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "RECICLAJE",
+    "forbidden_words": [
+      "PAPEL",
+      "MEDIO AMBIENTE",
+      "REUTILIZAR"
+    ]
+  },
+  {
+    "id": "TABU-049",
+    "source_page": 3,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "LABORABLE",
+    "forbidden_words": [
+      "TRABAJAR",
+      "DÍA",
+      "FESTIVO"
+    ]
+  },
+  {
+    "id": "TABU-050",
+    "source_page": 3,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "HIPOTECA",
+    "forbidden_words": [
+      "PISO",
+      "BANCO",
+      "PRÉSTAMO"
+    ]
+  },
+  {
+    "id": "TABU-051",
+    "source_page": 3,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "SANDALIA",
+    "forbidden_words": [
+      "ZAPATO",
+      "VERANO",
+      "PLAYA"
+    ]
+  },
+  {
+    "id": "TABU-052",
+    "source_page": 3,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "MIEDO",
+    "forbidden_words": [
+      "SENTIMIENTO",
+      "PELÍCULA",
+      "OSCURO"
+    ]
+  },
+  {
+    "id": "TABU-053",
+    "source_page": 3,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "BOMBILLA",
+    "forbidden_words": [
+      "LÁMPARA",
+      "LUZ",
+      "TECHO"
+    ]
+  },
+  {
+    "id": "TABU-054",
+    "source_page": 3,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "DESCUENTO",
+    "forbidden_words": [
+      "DINERO",
+      "TIENDA",
+      "OFERTA"
+    ]
+  },
+  {
+    "id": "TABU-055",
+    "source_page": 3,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "PENDIENTES",
+    "forbidden_words": [
+      "OREJAS",
+      "JOYA",
+      "MUJER"
+    ]
+  },
+  {
+    "id": "TABU-056",
+    "source_page": 3,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "ALTAVOZ",
+    "forbidden_words": [
+      "ORDENADOR",
+      "MÚSICA",
+      "OÍR"
+    ]
+  },
+  {
+    "id": "TABU-057",
+    "source_page": 3,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "REÑIR",
+    "forbidden_words": [
+      "BRONCA",
+      "PELEAR",
+      "TRAVESURA"
+    ]
+  },
+  {
+    "id": "TABU-058",
+    "source_page": 3,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "FONTANERO",
+    "forbidden_words": [
+      "TUBERÍA",
+      "AGUA",
+      "PROFESIÓN"
+    ]
+  },
+  {
+    "id": "TABU-059",
+    "source_page": 3,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "ENCHUFE",
+    "forbidden_words": [
+      "ELECTRICIDAD",
+      "CONECTAR",
+      "CABLE"
+    ]
+  },
+  {
+    "id": "TABU-060",
+    "source_page": 3,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "VACUNA",
+    "forbidden_words": [
+      "ENFERMEDAD",
+      "GRIPE",
+      "AGUJA"
+    ]
+  },
+  {
+    "id": "TABU-061",
+    "source_page": 4,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "ABRIR",
+    "forbidden_words": [
+      "CERRAR",
+      "PUERTA",
+      "LATA"
+    ]
+  },
+  {
+    "id": "TABU-062",
+    "source_page": 4,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "NOCHE",
+    "forbidden_words": [
+      "DÍA",
+      "OSCURO",
+      "LUNA"
+    ]
+  },
+  {
+    "id": "TABU-063",
+    "source_page": 4,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "RELOJ",
+    "forbidden_words": [
+      "HORA",
+      "PARED",
+      "MINUTO"
+    ]
+  },
+  {
+    "id": "TABU-064",
+    "source_page": 4,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "NARANJA",
+    "forbidden_words": [
+      "COLOR",
+      "FRUTA",
+      "LIMÓN"
+    ]
+  },
+  {
+    "id": "TABU-065",
+    "source_page": 4,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "PARED",
+    "forbidden_words": [
+      "SUELO",
+      "TECHO",
+      "CUADRO"
+    ]
+  },
+  {
+    "id": "TABU-066",
+    "source_page": 4,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "AMBULANCIA",
+    "forbidden_words": [
+      "HOSPITAL",
+      "ENFERMO",
+      "URGENCIA"
+    ]
+  },
+  {
+    "id": "TABU-067",
+    "source_page": 4,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "CUADERNO",
+    "forbidden_words": [
+      "ESCRIBIR",
+      "PAPEL",
+      "COLEGIO"
+    ]
+  },
+  {
+    "id": "TABU-068",
+    "source_page": 4,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "CAFÉ",
+    "forbidden_words": [
+      "DESAYUNO",
+      "LECHE",
+      "BEBER"
+    ]
+  },
+  {
+    "id": "TABU-069",
+    "source_page": 4,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "BESO",
+    "forbidden_words": [
+      "LABIOS",
+      "SALUDAR",
+      "AMOR"
+    ]
+  },
+  {
+    "id": "TABU-070",
+    "source_page": 4,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "CALVO",
+    "forbidden_words": [
+      "CABEZA",
+      "PELO",
+      "PEINAR"
+    ]
+  },
+  {
+    "id": "TABU-071",
+    "source_page": 4,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "FOTOGRAFÍA",
+    "forbidden_words": [
+      "CÁMARA",
+      "IMAGEN",
+      "VACACIONES"
+    ]
+  },
+  {
+    "id": "TABU-072",
+    "source_page": 4,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "CAMARERO",
+    "forbidden_words": [
+      "BAR",
+      "TRABAJAR",
+      "RESTAURANTE"
+    ]
+  },
+  {
+    "id": "TABU-073",
+    "source_page": 4,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "SOL",
+    "forbidden_words": [
+      "BRILLA",
+      "CIELO",
+      "VERANO"
+    ]
+  },
+  {
+    "id": "TABU-074",
+    "source_page": 4,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "AGUA",
+    "forbidden_words": [
+      "LLUVIA",
+      "BEBER",
+      "VASO"
+    ]
+  },
+  {
+    "id": "TABU-075",
+    "source_page": 4,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "JEFE",
+    "forbidden_words": [
+      "TRABAJO",
+      "MANDAR",
+      "OFICINA"
+    ]
+  },
+  {
+    "id": "TABU-076",
+    "source_page": 4,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "GAFAS",
+    "forbidden_words": [
+      "OJOS",
+      "VER",
+      "SOL"
+    ]
+  },
+  {
+    "id": "TABU-077",
+    "source_page": 4,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "CHAMPÚ",
+    "forbidden_words": [
+      "PELO",
+      "LAVAR",
+      "DUCHA"
+    ]
+  },
+  {
+    "id": "TABU-078",
+    "source_page": 4,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "LIBRO",
+    "forbidden_words": [
+      "LEER",
+      "ESCRIBIR",
+      "CLASE"
+    ]
+  },
+  {
+    "id": "TABU-079",
+    "source_page": 4,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "CUCHARA",
+    "forbidden_words": [
+      "TENEDOR",
+      "SOPA",
+      "COMER"
+    ]
+  },
+  {
+    "id": "TABU-080",
+    "source_page": 4,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "VENTANA",
+    "forbidden_words": [
+      "PUERTA",
+      "HABITACIÓN",
+      "LUZ"
+    ]
+  },
+  {
+    "id": "TABU-081",
+    "source_page": 4,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "CARA",
+    "forbidden_words": [
+      "OJOS",
+      "NARIZ",
+      "BOCA"
+    ]
+  },
+  {
+    "id": "TABU-082",
+    "source_page": 4,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "LEVANTARSE",
+    "forbidden_words": [
+      "CAMA",
+      "ACOSTARSE",
+      "MAÑANA"
+    ]
+  },
+  {
+    "id": "TABU-083",
+    "source_page": 4,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "BAÑO",
+    "forbidden_words": [
+      "LAVABO",
+      "RETRETE",
+      "CASA"
+    ]
+  },
+  {
+    "id": "TABU-084",
+    "source_page": 4,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "PERIÓDICO",
+    "forbidden_words": [
+      "REVISTA",
+      "NOTICIA",
+      "INFORMAR"
+    ]
+  },
+  {
+    "id": "TABU-085",
+    "source_page": 4,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "MORENO",
+    "forbidden_words": [
+      "OSCURO",
+      "PELO",
+      "RUBIO"
+    ]
+  },
+  {
+    "id": "TABU-086",
+    "source_page": 4,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "PESCADO",
+    "forbidden_words": [
+      "CARNE",
+      "COMER",
+      "MAR"
+    ]
+  },
+  {
+    "id": "TABU-087",
+    "source_page": 4,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "MONTAÑA",
+    "forbidden_words": [
+      "NIEVE",
+      "SUBIR",
+      "CAMPO"
+    ]
+  },
+  {
+    "id": "TABU-088",
+    "source_page": 4,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "ARMARIO",
+    "forbidden_words": [
+      "GUARDAR",
+      "ROPA",
+      "MUEBLE"
+    ]
+  },
+  {
+    "id": "TABU-089",
+    "source_page": 4,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "ÁRBOL",
+    "forbidden_words": [
+      "HOJAS",
+      "TRONCO",
+      "BOSQUE"
+    ]
+  },
+  {
+    "id": "TABU-090",
+    "source_page": 4,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "AVIÓN",
+    "forbidden_words": [
+      "VOLAR",
+      "AEROPUERTO",
+      "BILLETE"
+    ]
+  },
+  {
+    "id": "TABU-091",
+    "source_page": 5,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "PELIGRO",
+    "forbidden_words": [
+      "MIEDO",
+      "VIDA",
+      "MUERTE"
+    ]
+  },
+  {
+    "id": "TABU-092",
+    "source_page": 5,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "GRANJA",
+    "forbidden_words": [
+      "CAMPO",
+      "ANIMAL",
+      "CRIAR"
+    ]
+  },
+  {
+    "id": "TABU-093",
+    "source_page": 5,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "RÉGIMEN",
+    "forbidden_words": [
+      "DIETA",
+      "COMER",
+      "ADELGAZAR"
+    ]
+  },
+  {
+    "id": "TABU-094",
+    "source_page": 5,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "ATASCO",
+    "forbidden_words": [
+      "COCHES",
+      "CARRETERA",
+      "CIUDAD"
+    ]
+  },
+  {
+    "id": "TABU-095",
+    "source_page": 5,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "HUÉRFANO",
+    "forbidden_words": [
+      "NIÑO",
+      "PADRES",
+      "CUIDAR"
+    ]
+  },
+  {
+    "id": "TABU-096",
+    "source_page": 5,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "CHULETA",
+    "forbidden_words": [
+      "CERDO",
+      "CARNE",
+      "EXAMEN"
+    ]
+  },
+  {
+    "id": "TABU-097",
+    "source_page": 5,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "FAROLA",
+    "forbidden_words": [
+      "CALLE",
+      "NOCHE",
+      "ILUMINAR"
+    ]
+  },
+  {
+    "id": "TABU-098",
+    "source_page": 5,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "PULMÓN",
+    "forbidden_words": [
+      "RESPIRAR",
+      "AIRE",
+      "FUMAR"
+    ]
+  },
+  {
+    "id": "TABU-099",
+    "source_page": 5,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "MUDANZA",
+    "forbidden_words": [
+      "CAMIÓN",
+      "CASA",
+      "CAJAS"
+    ]
+  },
+  {
+    "id": "TABU-100",
+    "source_page": 5,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "MACETA",
+    "forbidden_words": [
+      "PLANTA",
+      "FLOR",
+      "REGAR"
+    ]
+  },
+  {
+    "id": "TABU-101",
+    "source_page": 5,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "ALMACÉN",
+    "forbidden_words": [
+      "CAMIÓN",
+      "GUARDAR",
+      "DESCARGAR"
+    ]
+  },
+  {
+    "id": "TABU-102",
+    "source_page": 5,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "TACAÑO",
+    "forbidden_words": [
+      "DINERO",
+      "PAGAR",
+      "INVITAR"
+    ]
+  },
+  {
+    "id": "TABU-103",
+    "source_page": 5,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "CHAMPÁN",
+    "forbidden_words": [
+      "LUJO",
+      "BURBUJAS",
+      "BRINDAR"
+    ]
+  },
+  {
+    "id": "TABU-104",
+    "source_page": 5,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "ORILLA",
+    "forbidden_words": [
+      "RIBERA",
+      "RÍO",
+      "MAR"
+    ]
+  },
+  {
+    "id": "TABU-105",
+    "source_page": 5,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "VIOLINISTA",
+    "forbidden_words": [
+      "MÚSICO",
+      "CUERDA",
+      "ORQUESTA"
+    ]
+  },
+  {
+    "id": "TABU-106",
+    "source_page": 5,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "DEBATE",
+    "forbidden_words": [
+      "POLÍTICA",
+      "HABLAR",
+      "TERTULIA"
+    ]
+  },
+  {
+    "id": "TABU-107",
+    "source_page": 5,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "AVERIARSE",
+    "forbidden_words": [
+      "ROMPERSE",
+      "FUNCIONAR",
+      "TALLER"
+    ]
+  },
+  {
+    "id": "TABU-108",
+    "source_page": 5,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "EXAMEN",
+    "forbidden_words": [
+      "PRUEBA",
+      "COLEGIO",
+      "HACER"
+    ]
+  },
+  {
+    "id": "TABU-109",
+    "source_page": 5,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "RIMEL",
+    "forbidden_words": [
+      "PESTAÑA",
+      "MAQUILLAR",
+      "MUJER"
+    ]
+  },
+  {
+    "id": "TABU-110",
+    "source_page": 5,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "INUNDACIÓN",
+    "forbidden_words": [
+      "AGUA",
+      "ARRASTRAR",
+      "LLUVIA"
+    ]
+  },
+  {
+    "id": "TABU-111",
+    "source_page": 5,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "TAQUILLA",
+    "forbidden_words": [
+      "ENTRADAS",
+      "TEATRO",
+      "FÚTBOL"
+    ]
+  },
+  {
+    "id": "TABU-112",
+    "source_page": 5,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "MANTEL",
+    "forbidden_words": [
+      "MESA",
+      "TELA",
+      "SERVILLETA"
+    ]
+  },
+  {
+    "id": "TABU-113",
+    "source_page": 5,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "ALIANZA",
+    "forbidden_words": [
+      "ANILLO",
+      "BODA",
+      "MATRIMONIO"
+    ]
+  },
+  {
+    "id": "TABU-114",
+    "source_page": 5,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "FACTURA",
+    "forbidden_words": [
+      "TELÉFONO",
+      "COMPRAR",
+      "PAGAR"
+    ]
+  },
+  {
+    "id": "TABU-115",
+    "source_page": 5,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "FRENO",
+    "forbidden_words": [
+      "COCHE",
+      "PARAR",
+      "MANO"
+    ]
+  },
+  {
+    "id": "TABU-116",
+    "source_page": 5,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "EPISODIO",
+    "forbidden_words": [
+      "LIBRO",
+      "SERIE",
+      "CAPÍTULO"
+    ]
+  },
+  {
+    "id": "TABU-117",
+    "source_page": 5,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "PINZAS",
+    "forbidden_words": [
+      "ROPA",
+      "TENDER",
+      "PELO"
+    ]
+  },
+  {
+    "id": "TABU-118",
+    "source_page": 5,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "TRADUCTOR",
+    "forbidden_words": [
+      "LENGUAS",
+      "ESCRIBIR",
+      "IDIOMAS"
+    ]
+  },
+  {
+    "id": "TABU-119",
+    "source_page": 5,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "CONSTITUCIÓN",
+    "forbidden_words": [
+      "LEY",
+      "ARTÍCULO",
+      "PAÍS"
+    ]
+  },
+  {
+    "id": "TABU-120",
+    "source_page": 5,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "PARTO",
+    "forbidden_words": [
+      "EMBARAZADA",
+      "NACER",
+      "MADRE"
+    ]
+  },
+  {
+    "id": "TABU-121",
+    "source_page": 6,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "SOMBRERO",
+    "forbidden_words": [
+      "CABEZA",
+      "GORRO",
+      "LLEVAR"
+    ]
+  },
+  {
+    "id": "TABU-122",
+    "source_page": 6,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "LLAMAR",
+    "forbidden_words": [
+      "NOMBRE",
+      "TELÉFONO",
+      "MÓVIL"
+    ]
+  },
+  {
+    "id": "TABU-123",
+    "source_page": 6,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "VIAJE",
+    "forbidden_words": [
+      "VACACIONES",
+      "AGENCIA",
+      "IR"
+    ]
+  },
+  {
+    "id": "TABU-124",
+    "source_page": 6,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "PEZ",
+    "forbidden_words": [
+      "ANIMAL",
+      "AGUA",
+      "PESCAR"
+    ]
+  },
+  {
+    "id": "TABU-125",
+    "source_page": 6,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "PISCINA",
+    "forbidden_words": [
+      "AGUA",
+      "NADAR",
+      "VERANO"
+    ]
+  },
+  {
+    "id": "TABU-126",
+    "source_page": 6,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "COMPARTIR",
+    "forbidden_words": [
+      "PISO",
+      "AMIGO",
+      "DAR"
+    ]
+  },
+  {
+    "id": "TABU-127",
+    "source_page": 6,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "CÉNTIMO",
+    "forbidden_words": [
+      "MONEDA",
+      "EURO",
+      "PRECIO"
+    ]
+  },
+  {
+    "id": "TABU-128",
+    "source_page": 6,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "CARNÉ",
+    "forbidden_words": [
+      "IDENTIDAD",
+      "CONDUCIR",
+      "TARJETA"
+    ]
+  },
+  {
+    "id": "TABU-129",
+    "source_page": 6,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "PILOTO",
+    "forbidden_words": [
+      "AVIÓN",
+      "VOLAR",
+      "AEROPUERTO"
+    ]
+  },
+  {
+    "id": "TABU-130",
+    "source_page": 6,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "PELUQUERÍA",
+    "forbidden_words": [
+      "PEINAR",
+      "PELO",
+      "CORTAR"
+    ]
+  },
+  {
+    "id": "TABU-131",
+    "source_page": 6,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "CAPITAL",
+    "forbidden_words": [
+      "PAÍS",
+      "MADRID",
+      "CIUDAD"
+    ]
+  },
+  {
+    "id": "TABU-132",
+    "source_page": 6,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "MUSEO",
+    "forbidden_words": [
+      "ARTE",
+      "VISITAR",
+      "PRADO"
+    ]
+  },
+  {
+    "id": "TABU-133",
+    "source_page": 6,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "ZOO",
+    "forbidden_words": [
+      "ANIMAL",
+      "VISITAR",
+      "SALVAJE"
+    ]
+  },
+  {
+    "id": "TABU-134",
+    "source_page": 6,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "VECINO",
+    "forbidden_words": [
+      "CASA",
+      "LADO",
+      "ASCENSOR"
+    ]
+  },
+  {
+    "id": "TABU-135",
+    "source_page": 6,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "PELÍCULA",
+    "forbidden_words": [
+      "CINE",
+      "DVD",
+      "TELEVISIÓN"
+    ]
+  },
+  {
+    "id": "TABU-136",
+    "source_page": 6,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "ESTACIÓN",
+    "forbidden_words": [
+      "METRO",
+      "AUTOBÚS",
+      "PARAR"
+    ]
+  },
+  {
+    "id": "TABU-137",
+    "source_page": 6,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "CUENTA",
+    "forbidden_words": [
+      "PEDIR",
+      "BANCO",
+      "DINERO"
+    ]
+  },
+  {
+    "id": "TABU-138",
+    "source_page": 6,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "PIZARRA",
+    "forbidden_words": [
+      "CLASE",
+      "ESCRIBIR",
+      "PROFESOR"
+    ]
+  },
+  {
+    "id": "TABU-139",
+    "source_page": 6,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "TOMATE",
+    "forbidden_words": [
+      "ENSALADA",
+      "ROJO",
+      "COMIDA"
+    ]
+  },
+  {
+    "id": "TABU-140",
+    "source_page": 6,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "RUEDA",
+    "forbidden_words": [
+      "COCHE",
+      "BICICLETA",
+      "CÍRCULO"
+    ]
+  },
+  {
+    "id": "TABU-141",
+    "source_page": 6,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "GUERRA",
+    "forbidden_words": [
+      "PAZ",
+      "EJÉRCITO",
+      "MUNDO"
+    ]
+  },
+  {
+    "id": "TABU-142",
+    "source_page": 6,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "HOSPITAL",
+    "forbidden_words": [
+      "ENFERMO",
+      "MEDICO",
+      "ENFERMERA"
+    ]
+  },
+  {
+    "id": "TABU-143",
+    "source_page": 6,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "MAPA",
+    "forbidden_words": [
+      "PAIS",
+      "CIUDAD",
+      "MIRAR"
+    ]
+  },
+  {
+    "id": "TABU-144",
+    "source_page": 6,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "VACACIONES",
+    "forbidden_words": [
+      "TRABAJO",
+      "VERANO",
+      "PLAYA"
+    ]
+  },
+  {
+    "id": "TABU-145",
+    "source_page": 6,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "TOALLA",
+    "forbidden_words": [
+      "BAÑO",
+      "SECAR",
+      "DUCHA"
+    ]
+  },
+  {
+    "id": "TABU-146",
+    "source_page": 6,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "TÍMIDO",
+    "forbidden_words": [
+      "HABLAR",
+      "GENTE",
+      "SOCIABLE"
+    ]
+  },
+  {
+    "id": "TABU-147",
+    "source_page": 6,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "DICCIONARIO",
+    "forbidden_words": [
+      "LIBRO",
+      "PALABRA",
+      "SIGNIFICAR"
+    ]
+  },
+  {
+    "id": "TABU-148",
+    "source_page": 6,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "CALEFACCIÓN",
+    "forbidden_words": [
+      "CALOR",
+      "INVIERNO",
+      "FRÍO"
+    ]
+  },
+  {
+    "id": "TABU-149",
+    "source_page": 6,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "MATEMÁTICAS",
+    "forbidden_words": [
+      "NÚMERO",
+      "ASIGNATURA",
+      "COLEGIO"
+    ]
+  },
+  {
+    "id": "TABU-150",
+    "source_page": 6,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "DISCOTECA",
+    "forbidden_words": [
+      "MÚSICA",
+      "BAILAR",
+      "SÁBADO"
+    ]
+  },
+  {
+    "id": "TABU-151",
+    "source_page": 7,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "HIDROMASAJE",
+    "forbidden_words": [
+      "AGUA",
+      "BAÑERA",
+      "RELAJARSE"
+    ]
+  },
+  {
+    "id": "TABU-152",
+    "source_page": 7,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "ALGA",
+    "forbidden_words": [
+      "PLANTA",
+      "OCÉANO",
+      "PEZ"
+    ]
+  },
+  {
+    "id": "TABU-153",
+    "source_page": 7,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "TRAMPA",
+    "forbidden_words": [
+      "JUEGO",
+      "MENTIR",
+      "RATÓN"
+    ]
+  },
+  {
+    "id": "TABU-154",
+    "source_page": 7,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "GOMINA",
+    "forbidden_words": [
+      "PELO",
+      "FIJAR",
+      "BOTE"
+    ]
+  },
+  {
+    "id": "TABU-155",
+    "source_page": 7,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "AYUNAR",
+    "forbidden_words": [
+      "COMER",
+      "ALIMENTO",
+      "HAMBRE"
+    ]
+  },
+  {
+    "id": "TABU-156",
+    "source_page": 7,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "AULA",
+    "forbidden_words": [
+      "CLASE",
+      "PIZARRA",
+      "PROFESOR"
+    ]
+  },
+  {
+    "id": "TABU-157",
+    "source_page": 7,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "VETERINARIO",
+    "forbidden_words": [
+      "MÉDICO",
+      "ANIMAL",
+      "CURAR"
+    ]
+  },
+  {
+    "id": "TABU-158",
+    "source_page": 7,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "COSER",
+    "forbidden_words": [
+      "AGUJA",
+      "BOTÓN",
+      "HILO"
+    ]
+  },
+  {
+    "id": "TABU-159",
+    "source_page": 7,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "PRESUPUESTO",
+    "forbidden_words": [
+      "PEDIR",
+      "DINERO",
+      "COSTAR"
+    ]
+  },
+  {
+    "id": "TABU-160",
+    "source_page": 7,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "DIAGNÓSTICO",
+    "forbidden_words": [
+      "ENFERMEDAD",
+      "RESULTADO",
+      "MÉDICO"
+    ]
+  },
+  {
+    "id": "TABU-161",
+    "source_page": 7,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "ACAMPAR",
+    "forbidden_words": [
+      "TIENDA",
+      "MONTAÑA",
+      "VACACIONES"
+    ]
+  },
+  {
+    "id": "TABU-162",
+    "source_page": 7,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "RIESGO",
+    "forbidden_words": [
+      "LABORAL",
+      "PELIGRO",
+      "DEPORTE"
+    ]
+  },
+  {
+    "id": "TABU-163",
+    "source_page": 7,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "DISFRAZ",
+    "forbidden_words": [
+      "FIESTA",
+      "CARNAVAL",
+      "VESTIDO"
+    ]
+  },
+  {
+    "id": "TABU-164",
+    "source_page": 7,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "HELICÓPTERO",
+    "forbidden_words": [
+      "VOLAR",
+      "PILOTO",
+      "AIRE"
+    ]
+  },
+  {
+    "id": "TABU-165",
+    "source_page": 7,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "PERDÓN",
+    "forbidden_words": [
+      "PEDIR",
+      "ERROR",
+      "AMISTAD"
+    ]
+  },
+  {
+    "id": "TABU-166",
+    "source_page": 7,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "RESACA",
+    "forbidden_words": [
+      "ALCOHOL",
+      "EMBORRACHARSE",
+      "DOLOR"
+    ]
+  },
+  {
+    "id": "TABU-167",
+    "source_page": 7,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "BOTÓN",
+    "forbidden_words": [
+      "CAMISA",
+      "ABROCHAR",
+      "PANTALÓN"
+    ]
+  },
+  {
+    "id": "TABU-168",
+    "source_page": 7,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "ANÁLISIS",
+    "forbidden_words": [
+      "SANGRE",
+      "PRUEBA",
+      "MÉDICO"
+    ]
+  },
+  {
+    "id": "TABU-169",
+    "source_page": 7,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "ROTONDA",
+    "forbidden_words": [
+      "CARRETERA",
+      "CÍRCULO",
+      "TRÁFICO"
+    ]
+  },
+  {
+    "id": "TABU-170",
+    "source_page": 7,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "SELVA",
+    "forbidden_words": [
+      "BOSQUE",
+      "ÁRBOL",
+      "AMAZONAS"
+    ]
+  },
+  {
+    "id": "TABU-171",
+    "source_page": 7,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "MEZQUITA",
+    "forbidden_words": [
+      "MUSULMÁN",
+      "REZAR",
+      "CÓRDOBA"
+    ]
+  },
+  {
+    "id": "TABU-172",
+    "source_page": 7,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "TROMPETA",
+    "forbidden_words": [
+      "VIENTO",
+      "INSTRUMENTO",
+      "TOCAR"
+    ]
+  },
+  {
+    "id": "TABU-173",
+    "source_page": 7,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "CLIP",
+    "forbidden_words": [
+      "PAPEL",
+      "METAL",
+      "PONER"
+    ]
+  },
+  {
+    "id": "TABU-174",
+    "source_page": 7,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "DESPEGAR",
+    "forbidden_words": [
+      "AVIÓN",
+      "AEROPUERTO",
+      "VIAJE"
+    ]
+  },
+  {
+    "id": "TABU-175",
+    "source_page": 7,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "BARRIGA",
+    "forbidden_words": [
+      "TRIPA",
+      "CERVEZA",
+      "EMBARAZADA"
+    ]
+  },
+  {
+    "id": "TABU-176",
+    "source_page": 7,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "INAUGURAR",
+    "forbidden_words": [
+      "ABRIR",
+      "POLÍTICO",
+      "ESTRENAR"
+    ]
+  },
+  {
+    "id": "TABU-177",
+    "source_page": 7,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "APERITIVO",
+    "forbidden_words": [
+      "COMIDA",
+      "TAPA",
+      "PINCHO"
+    ]
+  },
+  {
+    "id": "TABU-178",
+    "source_page": 7,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "EXPRIMIDOR",
+    "forbidden_words": [
+      "APARATO",
+      "ZUMO",
+      "NARANJA"
+    ]
+  },
+  {
+    "id": "TABU-179",
+    "source_page": 7,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "PARLAMENTO",
+    "forbidden_words": [
+      "PAÍS",
+      "POLÍTICO",
+      "CONGRESO"
+    ]
+  },
+  {
+    "id": "TABU-180",
+    "source_page": 7,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "BRINDAR",
+    "forbidden_words": [
+      "CELEBRAR",
+      "COPA",
+      "CHAMPÁN"
+    ]
+  },
+  {
+    "id": "TABU-181",
+    "source_page": 8,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "AUTOBÚS",
+    "forbidden_words": [
+      "VIAJE",
+      "BILLETE",
+      "ESTACIÓN"
+    ]
+  },
+  {
+    "id": "TABU-182",
+    "source_page": 8,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "ORDENADOR",
+    "forbidden_words": [
+      "INFORMÁTICA",
+      "PANTALLA",
+      "RATÓN"
+    ]
+  },
+  {
+    "id": "TABU-183",
+    "source_page": 8,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "EJÉRCITO",
+    "forbidden_words": [
+      "GUERRA",
+      "SOLDADO",
+      "PAÍS"
+    ]
+  },
+  {
+    "id": "TABU-184",
+    "source_page": 8,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "CIELO",
+    "forbidden_words": [
+      "ESTRELLA",
+      "SOL",
+      "NUBE"
+    ]
+  },
+  {
+    "id": "TABU-185",
+    "source_page": 8,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "ESTUDIAR",
+    "forbidden_words": [
+      "LIBRO",
+      "COLEGIO",
+      "CLASE"
+    ]
+  },
+  {
+    "id": "TABU-186",
+    "source_page": 8,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "BANCO",
+    "forbidden_words": [
+      "PARQUE",
+      "DINERO",
+      "SENTARSE"
+    ]
+  },
+  {
+    "id": "TABU-187",
+    "source_page": 8,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "DORMITORIO",
+    "forbidden_words": [
+      "CASA",
+      "HABITACIÓN",
+      "CAMA"
+    ]
+  },
+  {
+    "id": "TABU-188",
+    "source_page": 8,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "LIMPIAR",
+    "forbidden_words": [
+      "POLVO",
+      "CASA",
+      "BAÑO"
+    ]
+  },
+  {
+    "id": "TABU-189",
+    "source_page": 8,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "BARCO",
+    "forbidden_words": [
+      "MAR",
+      "PUERTO",
+      "VIAJE"
+    ]
+  },
+  {
+    "id": "TABU-190",
+    "source_page": 8,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "REGALO",
+    "forbidden_words": [
+      "CUMPLEAÑOS",
+      "DAR",
+      "FLORES"
+    ]
+  },
+  {
+    "id": "TABU-191",
+    "source_page": 8,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "BAILAR",
+    "forbidden_words": [
+      "CANTAR",
+      "DISCOTECA",
+      "MÚSICA"
+    ]
+  },
+  {
+    "id": "TABU-192",
+    "source_page": 8,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "TELEVISIÓN",
+    "forbidden_words": [
+      "VER",
+      "PELÍCULA",
+      "SOFÁ"
+    ]
+  },
+  {
+    "id": "TABU-193",
+    "source_page": 8,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "CAJERO",
+    "forbidden_words": [
+      "DINERO",
+      "TARJETA",
+      "BANCO"
+    ]
+  },
+  {
+    "id": "TABU-194",
+    "source_page": 8,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "JARDÍN",
+    "forbidden_words": [
+      "PARQUE",
+      "HIERBA",
+      "ÁRBOL"
+    ]
+  },
+  {
+    "id": "TABU-195",
+    "source_page": 8,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "OTOÑO",
+    "forbidden_words": [
+      "ESTACIÓN",
+      "ÁRBOL",
+      "HOJA"
+    ]
+  },
+  {
+    "id": "TABU-196",
+    "source_page": 8,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "CARRETERA",
+    "forbidden_words": [
+      "VIAJE",
+      "COCHE",
+      "CALLE"
+    ]
+  },
+  {
+    "id": "TABU-197",
+    "source_page": 8,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "ISLA",
+    "forbidden_words": [
+      "MAR",
+      "PLAYA",
+      "MALLORCA"
+    ]
+  },
+  {
+    "id": "TABU-198",
+    "source_page": 8,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "APELLIDO",
+    "forbidden_words": [
+      "NOMBRE",
+      "FAMILIA",
+      "CARNÉ"
+    ]
+  },
+  {
+    "id": "TABU-199",
+    "source_page": 8,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "DESAYUNAR",
+    "forbidden_words": [
+      "MAÑANA",
+      "CAFÉ",
+      "COMER"
+    ]
+  },
+  {
+    "id": "TABU-200",
+    "source_page": 8,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "SELLO",
+    "forbidden_words": [
+      "CARTA",
+      "SOBRE",
+      "PEGAR"
+    ]
+  },
+  {
+    "id": "TABU-201",
+    "source_page": 8,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "SOLTERO",
+    "forbidden_words": [
+      "CASADO",
+      "JOVEN",
+      "BODA"
+    ]
+  },
+  {
+    "id": "TABU-202",
+    "source_page": 8,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "BEBÉ",
+    "forbidden_words": [
+      "MADRE",
+      "CUIDAR",
+      "PEQUEÑO"
+    ]
+  },
+  {
+    "id": "TABU-203",
+    "source_page": 8,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "RIZADO",
+    "forbidden_words": [
+      "PELO",
+      "LISO",
+      "PEINAR"
+    ]
+  },
+  {
+    "id": "TABU-204",
+    "source_page": 8,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "CORBATA",
+    "forbidden_words": [
+      "CUELLO",
+      "HOMBRE",
+      "TRAJE"
+    ]
+  },
+  {
+    "id": "TABU-205",
+    "source_page": 8,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "JABÓN",
+    "forbidden_words": [
+      "AGUA",
+      "LAVARSE",
+      "MANOS"
+    ]
+  },
+  {
+    "id": "TABU-206",
+    "source_page": 8,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "CANSADO",
+    "forbidden_words": [
+      "TRABAJO",
+      "CAMA",
+      "DEPORTE"
+    ]
+  },
+  {
+    "id": "TABU-207",
+    "source_page": 8,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "LITRO",
+    "forbidden_words": [
+      "MEDIDA",
+      "BOTELLA",
+      "KILO"
+    ]
+  },
+  {
+    "id": "TABU-208",
+    "source_page": 8,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "QUESO",
+    "forbidden_words": [
+      "COMER",
+      "LECHE",
+      "CORTAR"
+    ]
+  },
+  {
+    "id": "TABU-209",
+    "source_page": 8,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "DOLER",
+    "forbidden_words": [
+      "MÉDICO",
+      "HOSPITAL",
+      "CABEZA"
+    ]
+  },
+  {
+    "id": "TABU-210",
+    "source_page": 8,
+    "level": "A1/A2",
+    "color": "azul",
+    "word": "RÍO",
+    "forbidden_words": [
+      "AGUA",
+      "EBRO",
+      "MAR"
+    ]
+  },
+  {
+    "id": "TABU-211",
+    "source_page": 9,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "ÁTICO",
+    "forbidden_words": [
+      "ARRIBA",
+      "SUBIR",
+      "PISO"
+    ]
+  },
+  {
+    "id": "TABU-212",
+    "source_page": 9,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "MANTA",
+    "forbidden_words": [
+      "CAMA",
+      "CALOR",
+      "INVIERNO"
+    ]
+  },
+  {
+    "id": "TABU-213",
+    "source_page": 9,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "INTERMITENTE",
+    "forbidden_words": [
+      "COCHE",
+      "GIRAR",
+      "LUZ"
+    ]
+  },
+  {
+    "id": "TABU-214",
+    "source_page": 9,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "ENVOLVER",
+    "forbidden_words": [
+      "REGALO",
+      "PAPEL",
+      "ABRIR"
+    ]
+  },
+  {
+    "id": "TABU-215",
+    "source_page": 9,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "ACERA",
+    "forbidden_words": [
+      "CIUDAD",
+      "CALLE",
+      "CARRETERA"
+    ]
+  },
+  {
+    "id": "TABU-216",
+    "source_page": 9,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "PEATÓN",
+    "forbidden_words": [
+      "ANDAR",
+      "ACERA",
+      "PASEO"
+    ]
+  },
+  {
+    "id": "TABU-217",
+    "source_page": 9,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "ESPEJO",
+    "forbidden_words": [
+      "MIRARSE",
+      "BAÑO",
+      "PEINARSE"
+    ]
+  },
+  {
+    "id": "TABU-218",
+    "source_page": 9,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "MICROSCOPIO",
+    "forbidden_words": [
+      "CIENCIA",
+      "INVESTIGACIÓN",
+      "PEQUEÑO"
+    ]
+  },
+  {
+    "id": "TABU-219",
+    "source_page": 9,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "ECLIPSE",
+    "forbidden_words": [
+      "SOL",
+      "LUNA",
+      "CIELO"
+    ]
+  },
+  {
+    "id": "TABU-220",
+    "source_page": 9,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "EMIGRANTE",
+    "forbidden_words": [
+      "PAÍS",
+      "VIAJAR",
+      "TRABAJO"
+    ]
+  },
+  {
+    "id": "TABU-221",
+    "source_page": 9,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "ESCALAR",
+    "forbidden_words": [
+      "MONTAÑA",
+      "SUBIR",
+      "PELIGROSO"
+    ]
+  },
+  {
+    "id": "TABU-222",
+    "source_page": 9,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "AGRICULTURA",
+    "forbidden_words": [
+      "ACTIVIDAD",
+      "CAMPO",
+      "CULTIVAR"
+    ]
+  },
+  {
+    "id": "TABU-223",
+    "source_page": 9,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "QUEMARSE",
+    "forbidden_words": [
+      "INCENDIO",
+      "FUEGO",
+      "COCINAR"
+    ]
+  },
+  {
+    "id": "TABU-224",
+    "source_page": 9,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "DESMAYO",
+    "forbidden_words": [
+      "CAERSE",
+      "CALOR",
+      "AIRE"
+    ]
+  },
+  {
+    "id": "TABU-225",
+    "source_page": 9,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "CIBERCAFÉ",
+    "forbidden_words": [
+      "INTERNET",
+      "BAR",
+      "ORDENADOR"
+    ]
+  },
+  {
+    "id": "TABU-226",
+    "source_page": 9,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "ATENTADO",
+    "forbidden_words": [
+      "TERRORISTA",
+      "MUERTO",
+      "AVIÓN"
+    ]
+  },
+  {
+    "id": "TABU-227",
+    "source_page": 9,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "DARDOS",
+    "forbidden_words": [
+      "JUGAR",
+      "DIANA",
+      "CAMPEONATO"
+    ]
+  },
+  {
+    "id": "TABU-228",
+    "source_page": 9,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "EVAPORAR",
+    "forbidden_words": [
+      "AGUA",
+      "CALOR",
+      "PLANTA"
+    ]
+  },
+  {
+    "id": "TABU-229",
+    "source_page": 9,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "MONÓLOGO",
+    "forbidden_words": [
+      "HABLAR",
+      "SÓLO",
+      "HUMOR"
+    ]
+  },
+  {
+    "id": "TABU-230",
+    "source_page": 9,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "BANQUETE",
+    "forbidden_words": [
+      "BODA",
+      "COMIDA",
+      "CELEBRACIÓN"
+    ]
+  },
+  {
+    "id": "TABU-231",
+    "source_page": 9,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "DELANTAL",
+    "forbidden_words": [
+      "MANCHA",
+      "COCINAR",
+      "TELA"
+    ]
+  },
+  {
+    "id": "TABU-232",
+    "source_page": 9,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "SACERDOTE",
+    "forbidden_words": [
+      "IGLESIA",
+      "MISA",
+      "RELIGIÓN"
+    ]
+  },
+  {
+    "id": "TABU-233",
+    "source_page": 9,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "HURACÁN",
+    "forbidden_words": [
+      "VIENTO",
+      "TORNADO",
+      "PELIGRO"
+    ]
+  },
+  {
+    "id": "TABU-234",
+    "source_page": 9,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "TÚNEL",
+    "forbidden_words": [
+      "MONTAÑA",
+      "OSCURO",
+      "METRO"
+    ]
+  },
+  {
+    "id": "TABU-235",
+    "source_page": 9,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "MEJILLA",
+    "forbidden_words": [
+      "CARA",
+      "ACARICIAR",
+      "BESO"
+    ]
+  },
+  {
+    "id": "TABU-236",
+    "source_page": 9,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "HIMNO",
+    "forbidden_words": [
+      "MÚSICA",
+      "PAÍS",
+      "TOCAR"
+    ]
+  },
+  {
+    "id": "TABU-237",
+    "source_page": 9,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "RETRATO",
+    "forbidden_words": [
+      "CUADRO",
+      "CARA",
+      "PINTOR"
+    ]
+  },
+  {
+    "id": "TABU-238",
+    "source_page": 9,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "ESCOBA",
+    "forbidden_words": [
+      "BARRER",
+      "FREGONA",
+      "SUELO"
+    ]
+  },
+  {
+    "id": "TABU-239",
+    "source_page": 9,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "PERCHA",
+    "forbidden_words": [
+      "ROPA",
+      "COLGAR",
+      "ARMARIO"
+    ]
+  },
+  {
+    "id": "TABU-240",
+    "source_page": 9,
+    "level": "B1/B2",
+    "color": "rosa",
+    "word": "CONTRASEÑA",
+    "forbidden_words": [
+      "CLAVE",
+      "ENTRAR",
+      "CORREO"
+    ]
+  },
+  {
+    "id": "TABU-241",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "ABUELO",
+    "forbidden_words": [
+      "FAMILIA",
+      "PADRE",
+      "VIEJO"
+    ]
+  },
+  {
+    "id": "TABU-242",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "ABUELA",
+    "forbidden_words": [
+      "FAMILIA",
+      "MADRE",
+      "VIEJA"
+    ]
+  },
+  {
+    "id": "TABU-243",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "AMIGO",
+    "forbidden_words": [
+      "PERSONA",
+      "CONOCER",
+      "QUERER"
+    ]
+  },
+  {
+    "id": "TABU-244",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "NIÑO",
+    "forbidden_words": [
+      "PEQUEÑO",
+      "HIJO",
+      "JOVEN"
+    ]
+  },
+  {
+    "id": "TABU-245",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "NIÑA",
+    "forbidden_words": [
+      "PEQUEÑA",
+      "HIJA",
+      "JOVEN"
+    ]
+  },
+  {
+    "id": "TABU-246",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "HOMBRE",
+    "forbidden_words": [
+      "PERSONA",
+      "CHICO",
+      "MUJER"
+    ]
+  },
+  {
+    "id": "TABU-247",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "MUJER",
+    "forbidden_words": [
+      "PERSONA",
+      "CHICA",
+      "HOMBRE"
+    ]
+  },
+  {
+    "id": "TABU-248",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "CHICO",
+    "forbidden_words": [
+      "NIÑO",
+      "JOVEN",
+      "HOMBRE"
+    ]
+  },
+  {
+    "id": "TABU-249",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "CHICA",
+    "forbidden_words": [
+      "NIÑA",
+      "JOVEN",
+      "MUJER"
+    ]
+  },
+  {
+    "id": "TABU-250",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "MADRE",
+    "forbidden_words": [
+      "MAMÁ",
+      "HIJO",
+      "FAMILIA"
+    ]
+  },
+  {
+    "id": "TABU-251",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "PADRE",
+    "forbidden_words": [
+      "PAPÁ",
+      "HIJO",
+      "FAMILIA"
+    ]
+  },
+  {
+    "id": "TABU-252",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "HERMANA",
+    "forbidden_words": [
+      "FAMILIA",
+      "HERMANO",
+      "HIJA"
+    ]
+  },
+  {
+    "id": "TABU-253",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "HERMANO",
+    "forbidden_words": [
+      "FAMILIA",
+      "HERMANA",
+      "HIJO"
+    ]
+  },
+  {
+    "id": "TABU-254",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "PROFESOR",
+    "forbidden_words": [
+      "CLASE",
+      "ENSEÑAR",
+      "COLEGIO"
+    ]
+  },
+  {
+    "id": "TABU-255",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "ESTUDIANTE",
+    "forbidden_words": [
+      "CLASE",
+      "APRENDER",
+      "COLEGIO"
+    ]
+  },
+  {
+    "id": "TABU-256",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "POLICÍA",
+    "forbidden_words": [
+      "CALLE",
+      "SEGURIDAD",
+      "LADRÓN"
+    ]
+  },
+  {
+    "id": "TABU-257",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "DOCTOR",
+    "forbidden_words": [
+      "MÉDICO",
+      "HOSPITAL",
+      "ENFERMO"
+    ]
+  },
+  {
+    "id": "TABU-258",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "ENFERMERA",
+    "forbidden_words": [
+      "HOSPITAL",
+      "MÉDICO",
+      "CURAR"
+    ]
+  },
+  {
+    "id": "TABU-259",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "COCINERO",
+    "forbidden_words": [
+      "COMIDA",
+      "RESTAURANTE",
+      "COCINAR"
+    ]
+  },
+  {
+    "id": "TABU-260",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "CASA",
+    "forbidden_words": [
+      "VIVIR",
+      "HABITACIÓN",
+      "FAMILIA"
+    ]
+  },
+  {
+    "id": "TABU-261",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "PUERTA",
+    "forbidden_words": [
+      "ABRIR",
+      "CERRAR",
+      "ENTRAR"
+    ]
+  },
+  {
+    "id": "TABU-262",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "VENTANA",
+    "forbidden_words": [
+      "CRISTAL",
+      "LUZ",
+      "ABRIR"
+    ]
+  },
+  {
+    "id": "TABU-263",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "MESA",
+    "forbidden_words": [
+      "COMER",
+      "SILLA",
+      "PLATO"
+    ]
+  },
+  {
+    "id": "TABU-264",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "SILLA",
+    "forbidden_words": [
+      "SENTARSE",
+      "MESA",
+      "MUEBLE"
+    ]
+  },
+  {
+    "id": "TABU-265",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "CAMA",
+    "forbidden_words": [
+      "DORMIR",
+      "HABITACIÓN",
+      "ALMOHADA"
+    ]
+  },
+  {
+    "id": "TABU-266",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "COCINA",
+    "forbidden_words": [
+      "COMIDA",
+      "COCINAR",
+      "CASA"
+    ]
+  },
+  {
+    "id": "TABU-267",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "BAÑO",
+    "forbidden_words": [
+      "DUCHA",
+      "LAVABO",
+      "CASA"
+    ]
+  },
+  {
+    "id": "TABU-268",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "ESCUELA",
+    "forbidden_words": [
+      "ESTUDIANTE",
+      "PROFESOR",
+      "CLASE"
+    ]
+  },
+  {
+    "id": "TABU-269",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "CLASE",
+    "forbidden_words": [
+      "PROFESOR",
+      "ESTUDIANTE",
+      "APRENDER"
+    ]
+  },
+  {
+    "id": "TABU-270",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "LÁPIZ",
+    "forbidden_words": [
+      "ESCRIBIR",
+      "PAPEL",
+      "BORRAR"
+    ]
+  },
+  {
+    "id": "TABU-271",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "BOLÍGRAFO",
+    "forbidden_words": [
+      "ESCRIBIR",
+      "TINTA",
+      "PAPEL"
+    ]
+  },
+  {
+    "id": "TABU-272",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "MOCHILA",
+    "forbidden_words": [
+      "LIBROS",
+      "ESPALDA",
+      "COLEGIO"
+    ]
+  },
+  {
+    "id": "TABU-273",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "PAPEL",
+    "forbidden_words": [
+      "ESCRIBIR",
+      "HOJA",
+      "BLANCO"
+    ]
+  },
+  {
+    "id": "TABU-274",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "REGLA",
+    "forbidden_words": [
+      "MEDIR",
+      "LÍNEA",
+      "CENTÍMETROS"
+    ]
+  },
+  {
+    "id": "TABU-275",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "TIJERAS",
+    "forbidden_words": [
+      "CORTAR",
+      "PAPEL",
+      "MANO"
+    ]
+  },
+  {
+    "id": "TABU-276",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "LIBRETA",
+    "forbidden_words": [
+      "ESCRIBIR",
+      "PÁGINAS",
+      "CLASE"
+    ]
+  },
+  {
+    "id": "TABU-277",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "GOMA",
+    "forbidden_words": [
+      "BORRAR",
+      "LÁPIZ",
+      "ERROR"
+    ]
+  },
+  {
+    "id": "TABU-278",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "ORDENADOR",
+    "forbidden_words": [
+      "PANTALLA",
+      "TECLADO",
+      "INTERNET"
+    ]
+  },
+  {
+    "id": "TABU-279",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "TECLADO",
+    "forbidden_words": [
+      "ESCRIBIR",
+      "ORDENADOR",
+      "LETRAS"
+    ]
+  },
+  {
+    "id": "TABU-280",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "MANZANA",
+    "forbidden_words": [
+      "FRUTA",
+      "ROJA",
+      "COMER"
+    ]
+  },
+  {
+    "id": "TABU-281",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "PLÁTANO",
+    "forbidden_words": [
+      "FRUTA",
+      "AMARILLO",
+      "MONO"
+    ]
+  },
+  {
+    "id": "TABU-282",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "NARANJA",
+    "forbidden_words": [
+      "FRUTA",
+      "ZUMO",
+      "COLOR"
+    ]
+  },
+  {
+    "id": "TABU-283",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "FRESA",
+    "forbidden_words": [
+      "FRUTA",
+      "ROJA",
+      "PEQUEÑA"
+    ]
+  },
+  {
+    "id": "TABU-284",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "UVA",
+    "forbidden_words": [
+      "FRUTA",
+      "VINO",
+      "PEQUEÑA"
+    ]
+  },
+  {
+    "id": "TABU-285",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "PERA",
+    "forbidden_words": [
+      "FRUTA",
+      "VERDE",
+      "MANZANA"
+    ]
+  },
+  {
+    "id": "TABU-286",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "SANDÍA",
+    "forbidden_words": [
+      "FRUTA",
+      "VERANO",
+      "GRANDE"
+    ]
+  },
+  {
+    "id": "TABU-287",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "LIMÓN",
+    "forbidden_words": [
+      "FRUTA",
+      "ÁCIDO",
+      "AMARILLO"
+    ]
+  },
+  {
+    "id": "TABU-288",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "PAN",
+    "forbidden_words": [
+      "COMER",
+      "BOCADILLO",
+      "HARINA"
+    ]
+  },
+  {
+    "id": "TABU-289",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "ARROZ",
+    "forbidden_words": [
+      "COMIDA",
+      "BLANCO",
+      "CHINO"
+    ]
+  },
+  {
+    "id": "TABU-290",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "AGUA",
+    "forbidden_words": [
+      "BEBER",
+      "VASO",
+      "LÍQUIDO"
+    ]
+  },
+  {
+    "id": "TABU-291",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "LECHE",
+    "forbidden_words": [
+      "BEBER",
+      "VACA",
+      "BLANCA"
+    ]
+  },
+  {
+    "id": "TABU-292",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "ZUMO",
+    "forbidden_words": [
+      "BEBER",
+      "FRUTA",
+      "NARANJA"
+    ]
+  },
+  {
+    "id": "TABU-293",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "CAFÉ",
+    "forbidden_words": [
+      "BEBER",
+      "CALIENTE",
+      "DESAYUNO"
+    ]
+  },
+  {
+    "id": "TABU-294",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "TÉ",
+    "forbidden_words": [
+      "BEBER",
+      "CALIENTE",
+      "TAZA"
+    ]
+  },
+  {
+    "id": "TABU-295",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "HUEVO",
+    "forbidden_words": [
+      "COMER",
+      "GALLINA",
+      "TORTILLA"
+    ]
+  },
+  {
+    "id": "TABU-296",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "POLLO",
+    "forbidden_words": [
+      "COMER",
+      "CARNE",
+      "AVE"
+    ]
+  },
+  {
+    "id": "TABU-297",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "PIZZA",
+    "forbidden_words": [
+      "COMER",
+      "ITALIA",
+      "QUESO"
+    ]
+  },
+  {
+    "id": "TABU-298",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "HELADO",
+    "forbidden_words": [
+      "POSTRE",
+      "FRÍO",
+      "VERANO"
+    ]
+  },
+  {
+    "id": "TABU-299",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "CHOCOLATE",
+    "forbidden_words": [
+      "DULCE",
+      "MARRÓN",
+      "CACAO"
+    ]
+  },
+  {
+    "id": "TABU-300",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "ROJO",
+    "forbidden_words": [
+      "COLOR",
+      "SANGRE",
+      "TOMATE"
+    ]
+  },
+  {
+    "id": "TABU-301",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "AZUL",
+    "forbidden_words": [
+      "COLOR",
+      "CIELO",
+      "MAR"
+    ]
+  },
+  {
+    "id": "TABU-302",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "VERDE",
+    "forbidden_words": [
+      "COLOR",
+      "PLANTA",
+      "HIERBA"
+    ]
+  },
+  {
+    "id": "TABU-303",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "AMARILLO",
+    "forbidden_words": [
+      "COLOR",
+      "SOL",
+      "LIMÓN"
+    ]
+  },
+  {
+    "id": "TABU-304",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "NEGRO",
+    "forbidden_words": [
+      "COLOR",
+      "OSCURO",
+      "NOCHE"
+    ]
+  },
+  {
+    "id": "TABU-305",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "BLANCO",
+    "forbidden_words": [
+      "COLOR",
+      "NIEVE",
+      "LECHE"
+    ]
+  },
+  {
+    "id": "TABU-306",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "ROSA",
+    "forbidden_words": [
+      "COLOR",
+      "FLOR",
+      "ROJO"
+    ]
+  },
+  {
+    "id": "TABU-307",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "GRIS",
+    "forbidden_words": [
+      "COLOR",
+      "NUBE",
+      "NEGRO"
+    ]
+  },
+  {
+    "id": "TABU-308",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "GRANDE",
+    "forbidden_words": [
+      "TAMAÑO",
+      "PEQUEÑO",
+      "MUCHO"
+    ]
+  },
+  {
+    "id": "TABU-309",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "PEQUEÑO",
+    "forbidden_words": [
+      "TAMAÑO",
+      "GRANDE",
+      "POCO"
+    ]
+  },
+  {
+    "id": "TABU-310",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "PERRO",
+    "forbidden_words": [
+      "ANIMAL",
+      "MASCOTA",
+      "LADRAR"
+    ]
+  },
+  {
+    "id": "TABU-311",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "GATO",
+    "forbidden_words": [
+      "ANIMAL",
+      "MASCOTA",
+      "MAULLAR"
+    ]
+  },
+  {
+    "id": "TABU-312",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "PÁJARO",
+    "forbidden_words": [
+      "ANIMAL",
+      "VOLAR",
+      "PLUMA"
+    ]
+  },
+  {
+    "id": "TABU-313",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "PEZ",
+    "forbidden_words": [
+      "ANIMAL",
+      "AGUA",
+      "NADAR"
+    ]
+  },
+  {
+    "id": "TABU-314",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "CABALLO",
+    "forbidden_words": [
+      "ANIMAL",
+      "MONTAR",
+      "GRANJA"
+    ]
+  },
+  {
+    "id": "TABU-315",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "VACA",
+    "forbidden_words": [
+      "ANIMAL",
+      "LECHE",
+      "GRANJA"
+    ]
+  },
+  {
+    "id": "TABU-316",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "CERDO",
+    "forbidden_words": [
+      "ANIMAL",
+      "ROSA",
+      "GRANJA"
+    ]
+  },
+  {
+    "id": "TABU-317",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "OVEJA",
+    "forbidden_words": [
+      "ANIMAL",
+      "LANA",
+      "GRANJA"
+    ]
+  },
+  {
+    "id": "TABU-318",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "RATÓN",
+    "forbidden_words": [
+      "ANIMAL",
+      "PEQUEÑO",
+      "QUESO"
+    ]
+  },
+  {
+    "id": "TABU-319",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "CONEJO",
+    "forbidden_words": [
+      "ANIMAL",
+      "OREJAS",
+      "SALTAR"
+    ]
+  },
+  {
+    "id": "TABU-320",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "COCHE",
+    "forbidden_words": [
+      "TRANSPORTE",
+      "CONDUCIR",
+      "RUEDAS"
+    ]
+  },
+  {
+    "id": "TABU-321",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "AUTOBÚS",
+    "forbidden_words": [
+      "TRANSPORTE",
+      "PARADA",
+      "VIAJAR"
+    ]
+  },
+  {
+    "id": "TABU-322",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "TREN",
+    "forbidden_words": [
+      "TRANSPORTE",
+      "ESTACIÓN",
+      "VÍA"
+    ]
+  },
+  {
+    "id": "TABU-323",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "AVIÓN",
+    "forbidden_words": [
+      "TRANSPORTE",
+      "VOLAR",
+      "AEROPUERTO"
+    ]
+  },
+  {
+    "id": "TABU-324",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "BARCO",
+    "forbidden_words": [
+      "TRANSPORTE",
+      "MAR",
+      "PUERTO"
+    ]
+  },
+  {
+    "id": "TABU-325",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "METRO",
+    "forbidden_words": [
+      "TRANSPORTE",
+      "CIUDAD",
+      "ESTACIÓN"
+    ]
+  },
+  {
+    "id": "TABU-326",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "BICICLETA",
+    "forbidden_words": [
+      "TRANSPORTE",
+      "PEDALES",
+      "RUEDAS"
+    ]
+  },
+  {
+    "id": "TABU-327",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "TAXI",
+    "forbidden_words": [
+      "TRANSPORTE",
+      "PAGAR",
+      "CIUDAD"
+    ]
+  },
+  {
+    "id": "TABU-328",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "CAMINAR",
+    "forbidden_words": [
+      "PIES",
+      "ANDAR",
+      "CALLE"
+    ]
+  },
+  {
+    "id": "TABU-329",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "CORRER",
+    "forbidden_words": [
+      "RÁPIDO",
+      "PIERNAS",
+      "DEPORTE"
+    ]
+  },
+  {
+    "id": "TABU-330",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "SALTAR",
+    "forbidden_words": [
+      "ARRIBA",
+      "PIERNAS",
+      "DEPORTE"
+    ]
+  },
+  {
+    "id": "TABU-331",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "LEER",
+    "forbidden_words": [
+      "LIBRO",
+      "OJOS",
+      "PALABRAS"
+    ]
+  },
+  {
+    "id": "TABU-332",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "ESCRIBIR",
+    "forbidden_words": [
+      "PAPEL",
+      "LÁPIZ",
+      "LETRAS"
+    ]
+  },
+  {
+    "id": "TABU-333",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "ESCUCHAR",
+    "forbidden_words": [
+      "OÍR",
+      "MÚSICA",
+      "OREJAS"
+    ]
+  },
+  {
+    "id": "TABU-334",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "HABLAR",
+    "forbidden_words": [
+      "BOCA",
+      "DECIR",
+      "PALABRAS"
+    ]
+  },
+  {
+    "id": "TABU-335",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "COMPRAR",
+    "forbidden_words": [
+      "TIENDA",
+      "DINERO",
+      "PAGAR"
+    ]
+  },
+  {
+    "id": "TABU-336",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "VENDER",
+    "forbidden_words": [
+      "TIENDA",
+      "DINERO",
+      "COMPRAR"
+    ]
+  },
+  {
+    "id": "TABU-337",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "BAILAR",
+    "forbidden_words": [
+      "MÚSICA",
+      "DISCOTECA",
+      "CUERPO"
+    ]
+  },
+  {
+    "id": "TABU-338",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "CANTAR",
+    "forbidden_words": [
+      "MÚSICA",
+      "VOZ",
+      "CANCIÓN"
+    ]
+  },
+  {
+    "id": "TABU-339",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "DORMIR",
+    "forbidden_words": [
+      "CAMA",
+      "NOCHE",
+      "OJOS"
+    ]
+  },
+  {
+    "id": "TABU-340",
+    "source_page": "añadida",
+    "level": "A1/A2",
+    "color": "azul añadido",
+    "word": "DESPERTARSE",
+    "forbidden_words": [
+      "MAÑANA",
+      "DORMIR",
+      "CAMA"
+    ]
+  }
+]

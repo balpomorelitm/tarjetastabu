@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#6C3483">
+    <title>Tab&uacute; Cards</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="app" aria-live="polite">
+      <section class="screen screen-select is-active" id="select-screen">
+        <header class="select-header">
+          <p class="kicker">Tab&uacute; Cards in Spanish</p>
+          <h1>Tab&uacute;</h1>
+        </header>
+
+        <div class="level-grid" id="level-controls" aria-label="Levels">
+          <button class="level-button level-a is-selected" type="button" data-level="A1/A2" aria-pressed="true">
+            <span class="level-name">A1/A2</span>
+          </button>
+          <button class="level-button level-b" type="button" data-level="B1/B2" aria-pressed="false">
+            <span class="level-name">B1/B2</span>
+          </button>
+        </div>
+
+        <label class="time-field" for="round-time">
+          <span>Round time</span>
+          <input id="round-time" type="number" min="10" max="300" step="5" value="60" inputmode="numeric" aria-describedby="time-help">
+        </label>
+        <p class="time-help" id="time-help">Seconds: 10-300</p>
+
+        <button class="start-button" id="start-round" type="button">START</button>
+        <p class="status-text" id="load-status">Loading cards...</p>
+      </section>
+
+      <section class="screen screen-game" id="game-screen" aria-label="Round">
+        <header class="game-topbar">
+          <button class="text-button" id="back-to-levels" type="button">Menu</button>
+          <p class="score" id="score-label">0 points</p>
+        </header>
+
+        <section class="timer-panel" aria-label="Timer">
+          <p class="timer" id="timer-display">60</p>
+          <div class="timer-controls">
+            <button class="small-button" id="timer-start" type="button">Start</button>
+            <button class="small-button" id="timer-pause" type="button">Pause</button>
+            <button class="small-button" id="timer-reset" type="button">Reset</button>
+          </div>
+        </section>
+
+        <article class="card is-waiting" id="card" aria-label="Card">
+          <p class="card-hint" id="card-hint">Press Start to reveal the first card</p>
+          <p class="target-word word-trigger" id="target-word" hidden></p>
+          <p class="translation target-translation" id="target-translation" hidden></p>
+          <ul class="taboo-list" id="taboo-list"></ul>
+        </article>
+
+        <div class="answer-controls">
+          <button class="answer-button yes-button" id="yes-button" type="button" disabled>Correcto</button>
+          <button class="answer-button pass-button" id="pass-button" type="button" disabled>Pasar</button>
+        </div>
+      </section>
+
+      <section class="screen screen-summary" id="summary-screen" aria-label="End of round">
+        <div class="summary-box">
+          <p class="kicker">Round over</p>
+          <h2 id="final-score">0 points</h2>
+          <div class="summary-actions">
+            <button class="start-button" id="new-round" type="button">New Round</button>
+            <button class="outline-button" id="change-level" type="button">Change Levels</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
